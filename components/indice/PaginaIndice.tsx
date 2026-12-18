@@ -57,7 +57,7 @@ export function PaginaIndice({ idioma, ruta }: { idioma: Idioma; ruta: string })
           <div className={`${s.perfilPie} ${s.entra}`} style={{ animationDelay: '640ms' }}>
             <p>{t.perfil.intro}</p>
             <div className={s.botones}>
-              <a href={contacto.cv} download className={s.botonAcento}>
+              <a href={contacto.cv} download="CV_Mauricio_Arcani.pdf" className={s.botonAcento}>
                 {t.nav.cv}
               </a>
               <a href="#cotizar" className={s.botonLinea}>
