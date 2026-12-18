@@ -205,12 +205,13 @@ export const textos: Record<Idioma, Textos> = {
     trayectoria: {
       titulo: 'Historial',
       items: [
-        { fecha: 'Actual', titulo: 'Cuadra, producto propio', lugar: 'App móvil, web y API', detalle: 'Diseño y desarrollo de punta a punta de una app de finanzas personales.' },
-        { fecha: '2025 – actual', titulo: 'Diplomado en Desarrollo Web Full Stack', lugar: 'Posgrado Univalle' },
-        { fecha: 'Proyectos', titulo: 'Sistemas para clientes', lugar: 'Bolivia', detalle: 'Una farmacéutica, una cadena de farmacias, una distribuidora de agua y una selección de voleibol universitaria.' },
-        { fecha: '2020 – 2025', titulo: 'Licenciatura en Ingeniería de Sistemas', lugar: 'Escuela Militar de Ingeniería (EMI)' },
-        { fecha: 'Pasantía', titulo: 'UTIC-EMI', lugar: 'Cochabamba', detalle: 'Mantenimiento de equipos e infraestructura de redes.' },
-        { fecha: 'Voluntariado', titulo: 'Organización Mano a Mano', lugar: 'Cochabamba', detalle: 'Mantenimiento de computadoras y apoyo en el control de inventario.' },
+        { fecha: 'Sep. 2026 – actual', titulo: 'Desarrollador de software', lugar: 'Nexus Infinity AI', detalle: 'Desarrollo sistemas de principio a fin e integro modelos de Claude: chatbots, un agente que pasa voz a texto y detecta qué datos registrar, y lectura de facturas para registrar gastos solos. Despliego en VPS con GitHub Actions.' },
+        { fecha: 'Jul. – sep. 2026', titulo: 'Pasante profesional', lugar: 'Escuela Militar de Ingeniería (EMI), Cochabamba', detalle: 'Desarrollé y mantuve sistemas institucionales: CRM, ERP, contrataciones e inscripciones.' },
+        { fecha: 'May. – jul. 2026', titulo: 'Pasante de desarrollo de software', lugar: 'JAITECH, Cochabamba', detalle: 'Desarrollé soluciones de software dentro del área asignada.' },
+        { fecha: 'Feb. – may. 2026', titulo: 'Pasante de desarrollo de software', lugar: 'Mundo Jr., Cochabamba', detalle: 'Apoyé en diversas tareas del área de desarrollo de software.' },
+        { fecha: 'Feb. – abr. 2026', titulo: 'Pasante', lugar: 'Cerámica Coboce, Cochabamba', detalle: 'Desarrollé un sistema de gestión de procesos, gestión documental y seguimiento de KPI. Soporte técnico, intranet y servidores.' },
+        { fecha: '2025 – actual', titulo: 'Posgrado en Desarrollo Web Full Stack', lugar: 'Universidad del Valle (Univalle)' },
+        { fecha: '2020 – 2025', titulo: 'Licenciatura en Ingeniería de Sistemas (titulado)', lugar: 'Escuela Militar de Ingeniería (EMI)' },
       ],
     },
     herramientas: {
@@ -221,8 +222,8 @@ export const textos: Record<Idioma, Textos> = {
         { nombre: 'Backend', items: ['Node.js', 'NestJS', 'Express', 'FastAPI'] },
         { nombre: 'Móvil', items: ['Flutter', 'React Native'] },
         { nombre: 'Datos', items: ['PostgreSQL', 'MongoDB', 'Redis', 'Prisma'] },
-        { nombre: 'Infraestructura', items: ['Docker', 'GitHub Actions', 'Vercel', 'AWS'] },
-        { nombre: 'Automatización', items: ['n8n', 'Webhooks', 'Pusher'] },
+        { nombre: 'Infraestructura', items: ['Docker', 'GitHub Actions', 'VPS', 'AWS', 'Google Cloud', 'Vercel'] },
+        { nombre: 'IA y automatización', items: ['Claude (LLM)', 'Agentes de IA', 'Voz a texto', 'n8n', 'Webhooks'] },
       ],
     },
     certificados: {
@@ -257,10 +258,10 @@ export const textos: Record<Idioma, Textos> = {
       disponible: 'Disponible para proyectos remotos',
       nombre: 'Mauricio Arcani',
       rol: 'Ingeniero de sistemas y desarrollador full stack',
-      intro: 'Me encargo del producto completo: modelo de datos, API, interfaz web y móvil, y puesta en marcha. Hablas directo conmigo, sin intermediarios.',
+      intro: 'Me encargo del producto completo: modelo de datos, API, interfaz web y móvil, integración con IA y puesta en marcha. Hablas directo conmigo, sin intermediarios.',
       datos: [
-        { etiqueta: 'Rol', valor: ['Ingeniero de sistemas', 'Desarrollador full stack'] },
-        { etiqueta: 'Formación', valor: ['Ingeniería de Sistemas, EMI', 'Diplomado Full Stack, Univalle'] },
+        { etiqueta: 'Rol', valor: ['Desarrollador de software', 'Nexus Infinity AI'] },
+        { etiqueta: 'Formación', valor: ['Ing. de Sistemas, EMI (titulado)', 'Posgrado Full Stack, Univalle'] },
         { etiqueta: 'Base', valor: ['Cochabamba, Bolivia (GMT-4)', 'Trabajo remoto'] },
         { etiqueta: 'Idiomas', valor: ['Español nativo', 'Inglés intermedio'] },
       ],
@@ -269,9 +270,9 @@ export const textos: Record<Idioma, Textos> = {
         sello: 'Disponible',
         campos: [
           { etiqueta: 'Profesión', valor: ['Ingeniero de sistemas'] },
-          { etiqueta: 'Rol', valor: ['Desarrollador full stack: web, móvil, APIs y automatización'] },
-          { etiqueta: 'Formación', valor: ['Ingeniería de Sistemas, EMI · Diplomado Full Stack, Univalle'] },
-          { etiqueta: 'Experiencia', valor: ['Pasantía en UTIC-EMI · proyectos para clientes reales'] },
+          { etiqueta: 'Rol', valor: ['Desarrollador de software en Nexus Infinity AI: web, móvil, APIs e IA'] },
+          { etiqueta: 'Formación', valor: ['Ingeniería de Sistemas, EMI (titulado) · Posgrado Full Stack, Univalle'] },
+          { etiqueta: 'Experiencia', valor: ['Nexus Infinity AI · pasantías en EMI, JAITECH, Mundo Jr. y Coboce'] },
           { etiqueta: 'Base', valor: ['Cochabamba, Bolivia (GMT-4) · trabajo remoto'] },
           { etiqueta: 'Idiomas', valor: ['Español nativo · Inglés intermedio'] },
         ],
@@ -284,7 +285,7 @@ export const textos: Record<Idioma, Textos> = {
       items: [
         { id: 'web', titulo: 'Sistemas web', desc: 'Inventario, ventas, clientes y reportes en un panel a tu medida.' },
         { id: 'tienda', titulo: 'Tiendas online', desc: 'Catálogo, carrito, pedidos y cobros por QR o tarjeta.' },
-        { id: 'auto', titulo: 'Automatización', desc: 'Chatbots de WhatsApp y flujos con n8n que trabajan solos.' },
+        { id: 'auto', titulo: 'Automatización', desc: 'Chatbots con IA para WhatsApp, agentes y flujos con n8n que trabajan solos.' },
       ],
     },
     proyectos: {
@@ -321,12 +322,13 @@ export const textos: Record<Idioma, Textos> = {
     trayectoria: {
       titulo: 'Track record',
       items: [
-        { fecha: 'Current', titulo: 'Cuadra, own product', lugar: 'Mobile app, web and API', detalle: 'End-to-end design and development of a personal finance app.' },
-        { fecha: '2025 – present', titulo: 'Full Stack Web Development Diploma', lugar: 'Univalle (postgraduate)' },
-        { fecha: 'Projects', titulo: 'Systems for clients', lugar: 'Bolivia', detalle: 'A pharmaceutical company, a pharmacy chain, a water distributor and a university volleyball team.' },
-        { fecha: '2020 – 2025', titulo: "Bachelor's in Systems Engineering", lugar: 'Escuela Militar de Ingeniería (EMI)' },
-        { fecha: 'Internship', titulo: 'UTIC-EMI', lugar: 'Cochabamba', detalle: 'Hardware maintenance and network infrastructure.' },
-        { fecha: 'Volunteering', titulo: 'Mano a Mano organization', lugar: 'Cochabamba', detalle: 'Computer maintenance and inventory control support.' },
+        { fecha: 'Sep 2026 – present', titulo: 'Software developer', lugar: 'Nexus Infinity AI', detalle: 'I build systems end to end and integrate Claude models: chatbots, an agent that turns voice into text and detects what data to record, and invoice reading to log expenses automatically. I deploy on VPS with GitHub Actions.' },
+        { fecha: 'Jul – Sep 2026', titulo: 'Professional intern', lugar: 'Escuela Militar de Ingeniería (EMI), Cochabamba', detalle: 'Built and maintained institutional systems: CRM, ERP, procurement and enrollment.' },
+        { fecha: 'May – Jul 2026', titulo: 'Software development intern', lugar: 'JAITECH, Cochabamba', detalle: 'Built software solutions within the assigned area.' },
+        { fecha: 'Feb – May 2026', titulo: 'Software development intern', lugar: 'Mundo Jr., Cochabamba', detalle: 'Supported various tasks in the software development area.' },
+        { fecha: 'Feb – Apr 2026', titulo: 'Intern', lugar: 'Cerámica Coboce, Cochabamba', detalle: 'Built a system for process management, document management and KPI tracking. Technical support, intranet and servers.' },
+        { fecha: '2025 – present', titulo: 'Postgraduate in Full Stack Web Development', lugar: 'Universidad del Valle (Univalle)' },
+        { fecha: '2020 – 2025', titulo: "Bachelor's in Systems Engineering (graduated)", lugar: 'Escuela Militar de Ingeniería (EMI)' },
       ],
     },
     herramientas: {
@@ -337,8 +339,8 @@ export const textos: Record<Idioma, Textos> = {
         { nombre: 'Backend', items: ['Node.js', 'NestJS', 'Express', 'FastAPI'] },
         { nombre: 'Mobile', items: ['Flutter', 'React Native'] },
         { nombre: 'Data', items: ['PostgreSQL', 'MongoDB', 'Redis', 'Prisma'] },
-        { nombre: 'Infrastructure', items: ['Docker', 'GitHub Actions', 'Vercel', 'AWS'] },
-        { nombre: 'Automation', items: ['n8n', 'Webhooks', 'Pusher'] },
+        { nombre: 'Infrastructure', items: ['Docker', 'GitHub Actions', 'VPS', 'AWS', 'Google Cloud', 'Vercel'] },
+        { nombre: 'AI and automation', items: ['Claude (LLM)', 'AI agents', 'Speech to text', 'n8n', 'Webhooks'] },
       ],
     },
     certificados: {
@@ -373,10 +375,10 @@ export const textos: Record<Idioma, Textos> = {
       disponible: 'Available for remote projects',
       nombre: 'Mauricio Arcani',
       rol: 'Systems engineer and full stack developer',
-      intro: 'I build the whole product: data model, API, web and mobile interface, and launch. You work directly with me, no middlemen.',
+      intro: 'I build the whole product: data model, API, web and mobile interface, AI integration and launch. You work directly with me, no middlemen.',
       datos: [
-        { etiqueta: 'Role', valor: ['Systems engineer', 'Full stack developer'] },
-        { etiqueta: 'Education', valor: ['Systems Engineering, EMI', 'Full Stack Diploma, Univalle'] },
+        { etiqueta: 'Role', valor: ['Software developer', 'Nexus Infinity AI'] },
+        { etiqueta: 'Education', valor: ['Systems Engineering, EMI (graduated)', 'Full Stack postgraduate, Univalle'] },
         { etiqueta: 'Based in', valor: ['Cochabamba, Bolivia (GMT-4)', 'Remote work'] },
         { etiqueta: 'Languages', valor: ['Spanish (native)', 'English (intermediate)'] },
       ],
@@ -385,9 +387,9 @@ export const textos: Record<Idioma, Textos> = {
         sello: 'Available',
         campos: [
           { etiqueta: 'Profession', valor: ['Systems engineer'] },
-          { etiqueta: 'Role', valor: ['Full stack developer: web, mobile, APIs and automation'] },
-          { etiqueta: 'Education', valor: ['Systems Engineering, EMI · Full Stack Diploma, Univalle'] },
-          { etiqueta: 'Experience', valor: ['Internship at UTIC-EMI · projects for real clients'] },
+          { etiqueta: 'Role', valor: ['Software developer at Nexus Infinity AI: web, mobile, APIs and AI'] },
+          { etiqueta: 'Education', valor: ['Systems Engineering, EMI (graduated) · Full Stack postgraduate, Univalle'] },
+          { etiqueta: 'Experience', valor: ['Nexus Infinity AI · internships at EMI, JAITECH, Mundo Jr. and Coboce'] },
           { etiqueta: 'Based in', valor: ['Cochabamba, Bolivia (GMT-4) · remote work'] },
           { etiqueta: 'Languages', valor: ['Spanish (native) · English (intermediate)'] },
         ],
@@ -400,7 +402,7 @@ export const textos: Record<Idioma, Textos> = {
       items: [
         { id: 'web', titulo: 'Web systems', desc: 'Inventory, sales, customers and reports in a dashboard built for you.' },
         { id: 'tienda', titulo: 'Online stores', desc: 'Catalog, cart, orders and payments by QR or card.' },
-        { id: 'auto', titulo: 'Automation', desc: 'WhatsApp chatbots and n8n workflows that run on their own.' },
+        { id: 'auto', titulo: 'Automation', desc: 'AI chatbots for WhatsApp, agents and n8n workflows that run on their own.' },
       ],
     },
     proyectos: {

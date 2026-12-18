@@ -734,6 +734,57 @@
   color: var(--acento);
 }
 
+/* Experiencia */
+
+.experiencia {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--linea);
+}
+
+.hito {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 8px 32px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.hitoFecha {
+  padding-top: 6px;
+  font-family: var(--f-mono), monospace;
+  font-size: 13px;
+  color: var(--tenue);
+}
+
+.hito:first-child .hitoFecha {
+  color: var(--acento);
+}
+
+.hitoTitulo {
+  margin: 0;
+  font-family: var(--f-display), sans-serif;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.hitoLugar {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: var(--suave);
+}
+
+.hitoDetalle {
+  margin: 0;
+  padding-top: 6px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--suave);
+}
+
 /* Celular: el detalle del proyecto se abre debajo de la fila */
 
 @media (max-width: 899px) {
@@ -751,6 +802,14 @@
 
   .filaTipo {
     display: none;
+  }
+
+  .hito {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hitoFecha {
+    padding-top: 0;
   }
 
   .nav {

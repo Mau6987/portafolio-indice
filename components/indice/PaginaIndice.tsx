@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { Revelar } from '@/components/Revelar'
 import { contacto, textos, type Idioma } from '@/lib/contenido'
 import { CotizadorIndice } from './CotizadorIndice'
+import { ExperienciaIndice } from './ExperienciaIndice'
 import { display, mono, texto } from './fuentes'
 import { ProyectosIndice } from './ProyectosIndice'
 import s from './indice.module.css'
@@ -19,6 +20,7 @@ export function PaginaIndice({ idioma, ruta }: { idioma: Idioma; ruta: string })
         <nav aria-label={idioma === 'es' ? 'Principal' : 'Main'} className={s.nav}>
           <a href="#servicios">{t.nav.servicios}</a>
           <a href="#proyectos">{t.nav.proyectos}</a>
+          <a href="#experiencia">{t.trayectoria.titulo}</a>
           <a href={`/${otro}${ruta}`} hrefLang={otro} lang={otro} className={s.idioma}>
             {t.nav.otroIdioma}
           </a>
@@ -87,6 +89,8 @@ export function PaginaIndice({ idioma, ruta }: { idioma: Idioma; ruta: string })
         </section>
 
         <ProyectosIndice idioma={idioma} />
+
+        <ExperienciaIndice idioma={idioma} />
 
         <CotizadorIndice idioma={idioma} />
       </main>
