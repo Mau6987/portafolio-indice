@@ -118,7 +118,7 @@ const proyectosEs: Proyecto[] = [
     stack: 'Next.js · Express · PostgreSQL · Pusher',
     aportes: ['Control de acceso por roles', 'Dashboards y gráficas de rendimiento', 'Notificaciones en tiempo real con Pusher', 'API con JWT e imágenes en Cloudinary'],
     repo: 'https://github.com/Mau6987/remate-front',
-    demo: 'http://techvoleyunv.lat/',
+    demo: 'https://reac-voley-tech-jenn.vercel.app/',
   },
   {
     id: 'pedidos',
